@@ -28,8 +28,8 @@ QRB complaint monitoring and quality performance tracking.
 
 ### QRB Dashboard
 
-![QRB Dashboard](QRB-Dashboard)
+![QRB Dashboard](QRB-Dashboard.png)
 
 ### QRB Monitoring Dashboard
 
-![QRB Monitoring](QRB-Monitoring)
+![QRB Monitoring](QRB-Monitoring.png)
